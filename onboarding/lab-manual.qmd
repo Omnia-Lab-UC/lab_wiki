@@ -146,14 +146,22 @@ use WhatsApp for lab matters.
 
 ### Weekly updates
 
-Lab members share weekly updates during our weekly lab meeting.
-If you can't attend a meeting, submit your update via
-[Microsoft Forms](https://forms.office.com/r/YyJjzYfytk) instead.
-Updates should take no more than 10 minutes to prepare and should include:
+Everyone posts a written update every week in Zulip, in the `#updates` stream,
+in a topic named after themselves, by Monday 12:00. Updates should take no more
+than 10 minutes to write and should include:
 
 - A brief bullet-point summary of tasks completed that week.
 - Plans for the upcoming week.
 - Any specific areas where you need support.
+
+Link to the PRs, figures, or plans you mention. Tomás reads your topic before
+your [1:1](../lab-life/lab-meetings.qmd#one-on-ones), and labmates can answer
+your need-support items there. For anything you'd rather not post, writing
+"let's talk in my 1:1" or sending Tomás a direct message is fine.
+
+Updates contain aggregates and figures only: no individual-level data and no
+credentials. See [Databases](../databases/index.qmd) for which datasets have
+sharing restrictions.
 
 Regular updates help maintain accountability, track progress, and ensure timely
 assistance when needed.

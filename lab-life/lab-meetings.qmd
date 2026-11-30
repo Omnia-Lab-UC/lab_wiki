@@ -1,18 +1,50 @@
 ---
 title: "Lab Meetings"
-description: "When we meet, who presents, and how to prepare."
+description: "When we meet as a lab and in 1:1s, how lab meetings run, and how to prepare."
 ---
 
-*Stub — fill in with the current schedule and format.*
+This format was agreed for summer 2026–27 (December–January). It will be
+reviewed again in early March, before the first semester.
 
 ## Schedule
 
-Day, time, and location/link.
+- **Lab meeting:** every two weeks, 60 minutes.
+- **1:1 with Tomás:** every two weeks, 30 minutes, in the weeks without a lab
+  meeting.
+
+So everyone meets Tomás once a week, alternating between the lab meeting and
+their 1:1. There are no meetings in the week between Christmas and New Year.
+
+Meeting times are set before each semester, and before the summer, from a
+single LettuceMeet poll of everyone's typical week. Tomás then sends recurring
+calendar invites. The invites carry the day, time, and room, so check your
+calendar rather than this page. If something comes up, a meeting can be held
+remotely instead.
 
 ## Format
 
-Rotation order, how long presentations run, journal club vs. research updates.
+Each lab meeting has two parts:
+
+1. **Round of updates.** Everyone takes 2–3 minutes: what's done, what's next,
+   and where you need support. These are the same three points as your
+   written [weekly update](../onboarding/lab-manual.qmd#weekly-updates).
+2. **Presentation slot.** One member has a 20-minute slot (see
+   [Presenting](#presenting)).
+
+## 1:1s {#one-on-ones}
+
+Tomás reads your [weekly update](../onboarding/lab-manual.qmd#weekly-updates)
+before your 1:1. To prepare:
+
+- Run the weekly check-in on your analysis plan (see
+  [Writing an Analysis Plan](../tutorials/analysis-plans.qmd#weekly-check-ins)).
+- Bring your open questions, each with a proposed answer.
 
 ## Presenting
 
-Where slides live, what to cover, tips for first-time presenters.
+The 20-minute slot rotates between members; the rotation order is to be
+decided. New members use their first slot to present the draft of their
+[analysis plan](../tutorials/analysis-plans.qmd).
+
+- **Where slides live:** to be decided.
+- **Journal club:** to be decided.

@@ -263,9 +263,9 @@ change log records it. If a slip eats the buffer or pushes back the end product,
 Claude doesn't squeeze everything else to make it fit. It writes the options
 (cut this, or move that) as an open question for Tomás, with your proposal.
 
-The check-in ends with a draft of your weekly update, in your voice, for Zulip or
-[lab meeting](../lab-life/lab-meetings.qmd). It reports rather than spins: if
-nothing got finished, it says so.
+The check-in ends with a draft of your weekly update, in your voice, for your
+topic in Zulip [`#updates`](../onboarding/lab-manual.qmd#weekly-updates). It
+reports rather than spins: if nothing got finished, it says so.
 
 ```
 Week 4 update: [project]

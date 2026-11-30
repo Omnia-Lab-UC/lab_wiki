@@ -10,7 +10,7 @@ checklist in your first week.
 ## Accounts and access
 
 - [ ] GitHub account added to the [Omnia-Lab-UC](https://github.com/Omnia-Lab-UC) organization
-- [ ] Lab [Zulip](https://omnialab.zulipchat.com/) account
+- [ ] Lab [Zulip](https://omnialab.zulipchat.com/) account; subscribe to `#updates` and start your topic (see [Weekly updates](lab-manual.qmd#weekly-updates))
 - [ ] University credentials and building access
 - [ ] Server / HPC account (see [Computing](../computing/index.qmd))
 - [ ] Seat in the lab's Claude organization, if you'll use AI tools (ask Tomás)
