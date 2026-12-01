@@ -1,0 +1,128 @@
+---
+title: "Research Lines"
+description: "The lab's three research lines, with the data, reading, and past projects for each."
+---
+
+The lab has three research lines: two on biology, and one cross-cutting line
+on the ethical and social side of the work. The
+[lab website](https://omnia-lab-uc.github.io/research/) describes them for
+readers outside the lab. This page is for lab members: for each line, which
+datasets we use, what to read, which projects have been done, and what we
+learned from them.
+
+When you start a project, find the line it belongs to. When it ends, link its
+[Projects](../projects/index.qmd) page from that line here.
+
+## Environmental exposures
+
+How environmental exposures, such as tobacco smoke and occupational
+exposures, are embedded across molecular layers, and whether that differs by
+sex. The goal is mechanistic hypotheses that link an exposure profile to the
+biological pathways it affects.
+
+- **Data:** [NHANES](../databases/nhanes.qmd) is the main dataset.
+- **Methods:** integrative multi-omics; see
+  [Shared across lines](#shared-across-lines).
+- **Projects:** none written up yet.
+
+## Sex differences in neurodegenerative disease
+
+Sex-specific molecular signatures of risk, progression, and phenotypic
+variation in neurodegenerative disease, mainly Alzheimer's disease, connected
+across molecular, clinical, and cognitive levels.
+
+- **Data:** [SEA-AD](../databases/sea-ad.qmd) (single-cell and spatial,
+  open), [ROSMAP](../databases/rosmap.qmd) and [ADNI](../databases/adni.qmd)
+  (controlled access; Tomás adds you).
+- **Getting started:** the
+  [single-cell tutorials](https://omnia-lab-uc.github.io/single-cell_tutorials/)
+  use SEA-AD and cover pseudoreplication (tutorial 03a) and pseudobulk testing
+  (tutorial 04).
+- **Methods:** [MOTCO](#motco), the lab's method for comparing multi-omics
+  trajectories between groups.
+- **Projects:**
+  - [Sex Differences in MTG Astrocytes](../projects/astrocyte-sex-differences-mtg.qmd)
+  - [Sex Differences Along a Microglia Trajectory in DLPFC](../projects/microglia-trajectory-sex-dlpfc.qmd)
+
+### MOTCO
+
+[MOTCO](https://github.com/Omnia-Lab-UC/MOTCO) (Multi-omics Trajectory
+Comparison) is the lab's own method and Python package. It builds a latent
+space from several omics blocks, with partial least squares or with
+similarity network fusion and spectral embedding. Then it tests whether
+groups follow different trajectories through that space across ordered
+stages, comparing their magnitude, angle, and shape with permutation tests
+(RRPP). The [documentation](https://omnia-lab-uc.github.io/MOTCO/) covers
+installation and the analysis API.
+
+In this line the groups are the sexes and the stages are disease stages, but
+the method isn't specific to sex: it compares any groups along any ordered
+stages.
+
+- **Background reading:** the
+  [patient similarity networks reading order](../papers/index.qmd#patient-similarity-networks)
+  in Papers covers similarity network fusion and spectral embedding.
+- **Applications:**
+  [`sead_sexdiff`](https://github.com/Omnia-Lab-UC/sead_sexdiff) (SEA-AD
+  astrocytes) and
+  [`adni_sexdiff`](https://github.com/Omnia-Lab-UC/adni_sexdiff) (ADNI serum
+  metabolomics, sex × disease stage).
+
+### Before you start a single-cell sex-differences analysis
+
+Both projects above ran into the same problems. Plan for them from the start:
+
+- **Sex-chromosome genes will top any list.** Y-linked genes, *XIST*, and
+  pseudoautosomal genes differ between males and females in every cell type.
+  Finding them confirms the sex labels are right; it isn't a result. Set them
+  aside before you run enrichment or interpret a gene list.
+- **The donor is the unit of analysis.** Sex is a property of the donor, so
+  testing nuclei as independent samples makes differences look far more
+  certain than they are. Sum counts per donor (pseudobulk) before testing.
+- **Ask about the interaction.** The main effect of sex is usually not the
+  question. "Does the effect of pathology differ by sex?" is a `Braak × Sex`
+  interaction.
+- **Adjust for more than one covariate.** Each project adjusted for one
+  (Braak stage, education). Add age at death, post-mortem interval, and the
+  number of nuclei per donor.
+- **Check where the signal comes from.** Both projects found genes typical of
+  another cell type (microglial MHC class II genes in astrocytes, neuronal
+  genes in microglia), likely from ambient RNA or mislabeled nuclei.
+- **Integrate donors before you cluster.** Otherwise clusters and trajectories
+  can be single donors.
+- **Replicate across regions.** SEA-AD covers MTG and DLPFC; a real sex
+  difference in a cell type should show up in both.
+
+Each project page ends with a list of next steps. Start there if you're
+picking up where it left off.
+
+## Ethical and societal dimensions
+
+A cross-cutting line: how producing biological knowledge from multi-omics
+data intersects with environmental injustice, climate change, and social
+inequities. It draws on bioethics to keep the lab's research responsible and
+aware of its context.
+
+- **Projects:** none written up yet.
+
+## Shared across lines
+
+- **Multi-omics integration.** Both biological lines combine several types
+  of data measured on the same people. The
+  [Multi-Omics Integration](../papers/multi-omics-integration.qmd) reading
+  list covers the main strategies.
+- **ROSMAP and ADNI** are Alzheimer's cohorts, but each collects much more
+  than diagnosis: omics, cognition, clinical data, and in ADNI, imaging.
+  Consider them for questions in other lines too.
+- **MOTCO** isn't tied to sex differences. If your question compares groups
+  along ordered stages, see [MOTCO](#motco).
+
+## Updating this page
+
+- When a project ends, link its page from its line.
+- When a line outgrows its section here, give it its own page in `research/`
+  (the sidebar picks it up automatically) and leave a short summary and a
+  link in its section on this page.
+- Describe the lines at the level of the lab website. This repo is public, so
+  unpublished hypotheses and planned analyses don't belong here. Exploratory
+  results go on [Projects](../projects/index.qmd) pages, labeled as such.

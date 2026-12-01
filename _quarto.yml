@@ -21,6 +21,9 @@ website:
       - section: "Onboarding"
         href: onboarding/index.qmd
         contents: onboarding/*.qmd
+      - section: "Research"
+        href: research/index.qmd
+        contents: research/*.qmd
       - text: "Tutorials"
         href: tutorials/index.qmd
       - section: "Papers"
