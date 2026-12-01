@@ -26,9 +26,6 @@ website:
       - section: "Papers"
         href: papers/index.qmd
         contents: papers/*.qmd
-      - section: "Protocols"
-        href: protocols/index.qmd
-        contents: protocols/*.qmd
       - section: "Computing"
         href: computing/index.qmd
         contents: computing/*.qmd
