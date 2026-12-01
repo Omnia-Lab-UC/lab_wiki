@@ -1,6 +1,6 @@
 # Omnia Lab Wiki
 
-Quarto site for the Omnia Lab (UC) wiki: onboarding, protocols, computing, and data practices.
+Quarto site for the Omnia Lab (UC) wiki: onboarding, tutorials, computing, and data practices.
 
 ## Local development
 
