@@ -43,6 +43,7 @@ That's it — the sidebar and the section's index page pick up new files automat
 | Folder | Use for |
 |---|---|
 | `onboarding/` | Getting started, accounts, expectations |
+| `research/` | The lab's research lines: one section per line in `index.qmd`, and a separate page for a line that outgrows it |
 | `tutorials/` | Hands-on guides and courses for lab tools and workflows |
 | `papers/` | Reading lists of foundational papers, one page per topic |
 | `computing/` | Servers, HPC, software, environments |
