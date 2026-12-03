@@ -1,0 +1,178 @@
+---
+title: "Sex Differences: Concepts and Study Design"
+description: "Where sex differences come from, how they show up in genomics and immunity, and how to design and analyse a study that tests for them."
+---
+
+Background reading on sex as a biological variable, not tied to one disease.
+Most entries are reviews. For the disease side, see
+[Sex Differences in Neurodegenerative Disease](sex-differences-neurodegeneration.qmd).
+
+## Concepts
+
+### McCarthy et al. (2012): Sex differences in the brain: the not so inconvenient truth
+
+McCarthy MM, Arnold AP, Ball GF, Blaustein JD, De Vries GJ. Sex differences in
+the brain: the not so inconvenient truth. *Journal of Neuroscience* 32(7),
+2241–2247 (2012).
+
+- [doi:10.1523/JNEUROSCI.5372-11.2012](https://doi.org/10.1523/JNEUROSCI.5372-11.2012)
+- [Free full text on PubMed Central (PMC3295598)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3295598/)
+
+**Why read it.** A short guide written for neuroscientists who don't
+specialise in sex differences. It sorts sex differences into three types:
+
+- **Sexual dimorphism:** the trait has two forms, one mostly in males and one
+  mostly in females.
+- **Sex difference:** the trait is on a continuum and the average differs
+  between males and females.
+- **Sex convergence and divergence:** the trait looks the same in both sexes
+  but the mechanism behind it differs, or a difference shows up only under a
+  challenge such as injury or stress.
+
+It then gives step-by-step strategies for finding the cause of a difference:
+hormones in adulthood, hormones during development, or sex chromosome genes.
+
+**Focus on.** "Classification of sex differences" and Table 1. Almost
+everything we measure is the second or third type. A difference that appears
+only under challenge is what a sex × pathology interaction tests for. The
+strategies in Figures 1 to 4 are animal experiments we don't run, but you need
+them to follow the mouse literature.
+
+### Arnold (2017): A general theory of sexual differentiation
+
+Arnold AP. A general theory of sexual differentiation. *Journal of
+Neuroscience Research* 95(1–2), 291–300 (2017).
+
+- [doi:10.1002/jnr.23884](https://doi.org/10.1002/jnr.23884)
+- [Free full text on PubMed Central (PMC5369239)](https://pmc.ncbi.nlm.nih.gov/articles/PMC5369239/)
+
+**Why read it.** It traces every sex difference back to the sex chromosomes,
+the only thing that differs between XX and XY zygotes. The Y chromosome gene
+*Sry* makes testes, which sets up lifelong differences in gonadal hormones,
+and other Y genes act outside the gonads. Having one or two X chromosomes adds
+further differences: *XIST* expression, higher expression of genes that escape
+X inactivation, and parental imprinting of X genes. These factors act in
+parallel. They can add up, and they can also cancel each other out.
+
+**Focus on.** Figure 1, and section 3 on the number of X chromosomes. It
+explains why *XIST* and X escape genes top every differential expression list
+between the sexes (see
+[Before you start a single-cell sex-differences analysis](../research/index.qmd#before-you-start-a-single-cell-sex-differences-analysis)).
+Also section 4: because sex-biasing factors can offset each other, two sexes
+with the same phenotype may reach it through different mechanisms.
+
+### Mauvais-Jarvis et al. (2020): Sex and gender: modifiers of health, disease, and medicine
+
+Mauvais-Jarvis F, Bairey Merz N, Barnes PJ, et al. Sex and gender: modifiers
+of health, disease, and medicine. *The Lancet* 396(10250), 565–582 (2020).
+
+- [doi:10.1016/S0140-6736(20)31561-0](https://doi.org/10.1016/S0140-6736%2820%2931561-0)
+- [Free full text on PubMed Central (PMC7440877)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7440877/)
+
+**Why read it.** A broad review that keeps sex and gender apart. Sex is
+biological: genetic, epigenetic, and hormonal influences on physiology and
+disease. Gender is social: it shapes how patients, clinicians, and communities
+behave, and that in turn affects health. The review then goes through the
+leading causes of death and morbidity one by one, Alzheimer's disease among
+them, covering epidemiology, mechanisms, presentation, and response to
+treatment.
+
+**Focus on.** The first two sections, "Sex as a genetic modifier of biology
+and disease" and "Gender as a determinant of patients' and doctors'
+behaviour", with Figures 1 and 2. Then the Alzheimer's disease subsection.
+Read the other diseases when your work touches them.
+
+## Genomics and immunity
+
+### Khramtsova et al. (2019): The role of sex in the genomics of human complex traits
+
+Khramtsova EA, Davis LK, Stranger BE. The role of sex in the genomics of human
+complex traits. *Nature Reviews Genetics* 20(3), 173–190 (2019).
+
+- [doi:10.1038/s41576-018-0083-1](https://doi.org/10.1038/s41576-018-0083-1)
+  (paywalled)
+- [PDF in lab-papers](https://github.com/Omnia-Lab-UC/lab-papers/blob/main/khramtsova-2019-sex-genomics-complex-traits.pdf)
+  (lab members only)
+
+**Why read it.** Nearly all complex traits and diseases differ between the
+sexes in prevalence, age of onset, severity, or progression. This review
+covers the genetic models and mechanisms that can produce those differences,
+and the genomic methods used to study them.
+
+**Focus on.** How a sex difference in a trait can arise genetically, and how
+studies test for it. Read it before a project that uses genotype data, or
+when you need to explain why a variant or a gene could act differently in
+males and females.
+
+### Klein & Flanagan (2016): Sex differences in immune responses
+
+Klein SL, Flanagan KL. Sex differences in immune responses. *Nature Reviews
+Immunology* 16(10), 626–638 (2016).
+
+- [doi:10.1038/nri.2016.90](https://doi.org/10.1038/nri.2016.90) (paywalled)
+- [PDF in lab-papers](https://github.com/Omnia-Lab-UC/lab-papers/blob/main/klein-2016-sex-differences-immune-responses.pdf)
+  (lab members only)
+
+**Why read it.** The standard reference on how immune responses differ between
+males and females, in both innate and adaptive immunity. Some differences are
+present throughout life and others only between puberty and reproductive
+senescence, which points to both genes and hormones. The review links these
+differences to autoimmune disease, cancer, infection, and vaccine response.
+
+**Focus on.** The innate immunity material and the split between genetic and
+hormonal causes. Microglia are the brain's innate immune cells, so this is the
+background for the glia and immunity papers on the
+[neurodegeneration page](sex-differences-neurodegeneration.qmd#glia-and-immunity).
+Its figures are also a good source for presentations.
+
+## Study design and analysis
+
+### Rich-Edwards et al. (2018): Sex and gender differences research design for basic, clinical, and population studies
+
+Rich-Edwards JW, Kaiser UB, Chen GL, Manson JE, Goldstein JM. Sex and gender
+differences research design for basic, clinical, and population studies:
+essentials for investigators. *Endocrine Reviews* 39(4), 424–439 (2018).
+
+- [doi:10.1210/er.2017-00246](https://doi.org/10.1210/er.2017-00246)
+- [Free full text on PubMed Central (PMC7263836)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7263836/)
+
+**Why read it.** A methods paper that follows a study from start to finish:
+motivation, subject selection, sample size, data collection, analysis, and
+interpretation. Its main point is that a sex difference should be tested as
+effect modification (an interaction), and that conclusions drawn from
+sex-stratified results need caution.
+
+**Focus on.** Two sections:
+
+- "Sample size considerations for studies including males and females". It
+  ranks three situations: power to detect the interaction (ideal), power to
+  detect main effects within each sex (next best), and simply including both
+  sexes (better than nothing).
+- "Analysis, Reporting, and Interpretation of Sex Differences": why
+  stratifying everything by sex is a problem, prespecified tests, confounding,
+  and variables that lie on the pathway between sex and the outcome.
+
+Use Table 1 as a checklist when you write an
+[analysis plan](../tutorials/analysis-plans.qmd).
+
+### Garcia-Sifuentes & Maney (2021): Reporting and misreporting of sex differences in the biological sciences
+
+Garcia-Sifuentes Y, Maney DL. Reporting and misreporting of sex differences in
+the biological sciences. *eLife* 10, e70817 (2021).
+
+- [doi:10.7554/eLife.70817](https://doi.org/10.7554/eLife.70817) (open access)
+- [Free full text on PubMed Central (PMC8562995)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8562995/)
+
+**Why read it.** Not a review: a survey of how 147 articles from nine
+biological disciplines reported sex differences. Most claimed a difference,
+but the statistics to back it were often missing. When authors claimed that a
+treatment had a sex-specific effect, they usually had not tested whether
+males and females responded differently. The opposite error also turned up:
+pooling the sexes without first testing for a difference.
+
+**Focus on.** In the Discussion, "Testing for interactions in a factorial
+design" and "Pooling across sex", with Figure 2. The lesson is that an effect
+that is significant in one sex and not in the other is not evidence of a sex
+difference. Only the interaction test is. That is the reason behind "ask about
+the interaction" in
+[Before you start a single-cell sex-differences analysis](../research/index.qmd#before-you-start-a-single-cell-sex-differences-analysis).

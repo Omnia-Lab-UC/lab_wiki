@@ -1,0 +1,256 @@
+---
+title: "Sex Differences in Neurodegenerative Disease"
+description: "Reviews on how sex shapes brain aging, Alzheimer's disease, glial and immune responses, and other neurodegenerative diseases."
+---
+
+Reviews for the lab's
+[sex differences line](../research/index.qmd#sex-differences-in-neurodegenerative-disease).
+Most are about Alzheimer's disease. For the concepts and the statistics behind
+them, see
+[Sex Differences: Concepts and Study Design](sex-differences.qmd).
+
+## Brain aging
+
+### Dubal et al. (2025): Biological sex matters in brain aging
+
+Dubal DB, Murphy CT, Suh Y, Benayoun BA. Biological sex matters in brain
+aging. *Neuron* 113(1), 2–6 (2025).
+
+- [doi:10.1016/j.neuron.2024.12.005](https://doi.org/10.1016/j.neuron.2024.12.005)
+- [Free full text on PubMed Central (PMC12210274)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12210274/)
+
+**Why read it.** A five-page perspective and the easiest place to start. It
+argues that every cell has a sex and that aging research has to study female
+and male biology separately. It covers what human data show about sex
+differences in longevity and brain aging, and what worms, genetic mouse
+models, and human genetics each contribute to finding the causes.
+
+**Focus on.** Read all of it; it's short. Figure 1 gives an overview of how
+sex differences in brain aging and cognition are studied.
+
+### Ansere et al. (2025): Strategies for studying sex differences in brain aging
+
+Ansere VA, Kim SS, Marino F, Morillo K, Dubal DB, Murphy CT, Suh Y, Benayoun
+BA. Strategies for studying sex differences in brain aging. *Trends in
+Genetics* 41(8), 678–690 (2025).
+
+- [doi:10.1016/j.tig.2025.02.001](https://doi.org/10.1016/j.tig.2025.02.001)
+- [Free full text on PubMed Central (PMC12324943)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12324943/)
+
+**Why read it.** The methods companion to Dubal et al. (2025), from the same
+group of authors. It reviews the models used to separate the effects of
+gonadal hormones from those of sex chromosomes (Four Core Genotypes and XY\*
+mice), models of X inactivation and escape, simpler organisms, and studies in
+humans and non-human primates. It closes with omics and bioinformatics
+approaches.
+
+**Focus on.** "Studying sex-differences in humans and non-human primates" and
+"Bioinformatics approaches of studying sex differences". The second one lists
+bulk and single-cell omics studies and public resources such as GTEx that can
+be reused for sex-stratified analyses. Box 1 explains chromosomal and hormonal
+contributions to sex effects. Come back to Figure 2 and Table 1 when a mouse
+paper mentions one of the models.
+
+## Alzheimer's disease
+
+### Ferretti et al. (2018): Sex differences in Alzheimer disease — the gateway to precision medicine
+
+Ferretti MT, Iulita MF, Cavedo E, et al. Sex differences in Alzheimer disease
+— the gateway to precision medicine. *Nature Reviews Neurology* 14(8), 457–469
+(2018).
+
+- [doi:10.1038/s41582-018-0032-9](https://doi.org/10.1038/s41582-018-0032-9)
+  (paywalled)
+- [PDF in lab-papers](https://github.com/Omnia-Lab-UC/lab-papers/blob/main/ferretti-2018-sex-differences-alzheimer-disease.pdf)
+  (lab members only)
+
+**Why read it.** The standard clinical overview, from the Women's Brain
+Project and the Alzheimer Precision Medicine Initiative. It reviews the
+evidence for sex differences in symptoms, progression, biomarkers, risk
+factors, and treatment. Its conclusion is that the disease shows up in
+sex-specific patterns, with differences in the rates of cognitive decline and
+brain atrophy, so sex is a key variable for explaining why patients differ.
+
+**Focus on.** The material on progression and biomarkers. Those are the
+phenotypes we model across disease stages. Also the discussion of knowledge
+gaps.
+
+### Aggarwal & Mielke (2023): Sex differences in Alzheimer's disease
+
+Aggarwal NT, Mielke MM. Sex differences in Alzheimer's disease. *Neurologic
+Clinics* 41(2), 343–358 (2023).
+
+- [doi:10.1016/j.ncl.2023.01.001](https://doi.org/10.1016/j.ncl.2023.01.001)
+- [Free full text on PubMed Central (PMC10321561)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10321561/)
+
+**Why read it.** A short review from an epidemiological point of view. It asks
+how much of the difference between women and men in Alzheimer's dementia comes
+from longevity, survival bias, and comorbidities. It also covers sex-specific
+risk factors, hormones, genetics, clinical presentation, and biomarkers in
+cerebrospinal fluid, imaging, and blood.
+
+**Focus on.** "Epidemiology" and "Considerations: Sex-Specific Risk Factors",
+and Table 1, which summarises the known differences. Keep the survival
+question in mind with any cohort: more women than men with Alzheimer's
+dementia is not, on its own, evidence of a biological effect of sex.
+
+### Lopez-Lee et al. (2024): Mechanisms of sex differences in Alzheimer's disease
+
+Lopez-Lee C, Torres ERS, Carling G, Gan L. Mechanisms of sex differences in
+Alzheimer's disease. *Neuron* 112(8), 1208–1221 (2024).
+
+- [doi:10.1016/j.neuron.2024.01.024](https://doi.org/10.1016/j.neuron.2024.01.024)
+- [Free full text on PubMed Central (PMC11076015)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11076015/)
+
+**Why read it.** The current review of mechanisms. It covers how sex hormones
+and sex chromosomes interact with aging, innate immune responses, metabolism,
+autophagy, and the gut microbiome, and it brings together results from
+single-cell RNA sequencing, metabolomics, and multi-omics studies.
+
+**Focus on.** "Sex chromosomes and sex hormones", "Sex differences in
+maladaptive innate immune responses", and "Sex differences in metabolism",
+with Figure 2. "Limitations & future directions" lists open questions.
+
+### Guo et al. (2022): Sex differences in Alzheimer's disease: insights from the multiomics landscape
+
+Guo L, Zhong MB, Zhang L, Zhang B, Cai D. Sex differences in Alzheimer's
+disease: insights from the multiomics landscape. *Biological Psychiatry*
+91(1), 61–71 (2022).
+
+- [doi:10.1016/j.biopsych.2021.02.968](https://doi.org/10.1016/j.biopsych.2021.02.968)
+- [Free full text on PubMed Central (PMC8996342)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8996342/)
+
+**Why read it.** The review closest to what we do. It summarises what bulk
+tissue and single-cell omics studies have found about sex differences in
+Alzheimer's disease, along with the effects of sex chromosomes and hormones
+and the interplay between sex and *APOE* ε4. Neuroinflammation and bioenergetic
+metabolism come up repeatedly as sex-biased pathways.
+
+**Focus on.** "Bulk tissue omics studies of sex differences in AD" and
+"Single-cell omics studies of cell type-specific contributions to sex
+differences in AD". Table 1 lists the large omics studies the review draws on,
+including ROSMAP-based ones. Check it before you start a project to see what
+has already been reported for your cell type or data type.
+
+### Riedel et al. (2016): Age, APOE and sex: triad of risk of Alzheimer's disease
+
+Riedel BC, Thompson PM, Brinton RD. Age, APOE and sex: triad of risk of
+Alzheimer's disease. *Journal of Steroid Biochemistry and Molecular Biology*
+160, 134–147 (2016).
+
+- [doi:10.1016/j.jsbmb.2016.03.012](https://doi.org/10.1016/j.jsbmb.2016.03.012)
+- [Free full text on PubMed Central (PMC4905558)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4905558/)
+
+**Why read it.** On how the three main risk factors for late-onset Alzheimer's
+disease interact. The risk from *APOE* ε4 is greater in women than in men,
+most clearly in women with one copy, while men with two copies are reported to
+be at greater risk. The authors propose that the metabolic changes of the
+transition to menopause give women a risk profile of their own.
+
+**Focus on.** Section 3, "Sex Differences in APOE Genotype and Risk of
+Alzheimer's", and Table 1. Section 2 is an overview of *APOE* if you're new to
+it. The practical point: *APOE* genotype belongs in any analysis of sex
+differences in Alzheimer's disease. For more recent evidence, see the section
+on sex and genetic risk factors in Guo et al. (2022).
+
+### Castro-Aldrete et al. (2025): Alzheimer disease seen through the lens of sex and gender
+
+Castro-Aldrete L, Einsiedler M, Novakova Martinkova J, et al. Alzheimer
+disease seen through the lens of sex and gender. *Nature Reviews Neurology*
+21(5), 235–249 (2025).
+
+- [doi:10.1038/s41582-025-01071-0](https://doi.org/10.1038/s41582-025-01071-0)
+  (paywalled; get it through the university library)
+
+**Why read it.** The most recent clinical update. It shares several authors
+with Ferretti et al. (2018) and looks at how sex and gender bear on what has
+changed since then: disease-modifying therapies, fluid biomarkers, cognitive
+assessment tools, and multidomain lifestyle interventions.
+
+**Focus on.** The parts on fluid biomarkers and cognitive assessment. They
+matter when the outcome in your analysis is a biomarker-defined stage or a
+cognitive score. Read it after Ferretti et al. (2018).
+
+## Glia and immunity
+
+For background on sex differences in immune responses in general, see
+[Klein & Flanagan (2016)](sex-differences.qmd#klein-flanagan-2016-sex-differences-in-immune-responses).
+
+### Kodama & Gan (2019): Do microglial sex differences contribute to sex differences in neurodegenerative diseases?
+
+Kodama L, Gan L. Do microglial sex differences contribute to sex differences
+in neurodegenerative diseases? *Trends in Molecular Medicine* 25(9), 741–749
+(2019).
+
+- [doi:10.1016/j.molmed.2019.05.001](https://doi.org/10.1016/j.molmed.2019.05.001)
+- [Free full text on PubMed Central (PMC7338035)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7338035/)
+
+**Why read it.** A short opinion piece organised as a series of questions. Are
+microglia from males and females different? How do the differences arise? Do
+they matter for disease? How should they be studied?
+
+**Focus on.** "Are microglia from males and females different?" and "How to
+study microglial sex differences?", with Figures 2 and 3. Read it before
+picking up the
+[microglia trajectory project](../projects/microglia-trajectory-sex-dlpfc.qmd).
+
+### Lopez-Lee et al. (2022): Sex differences in neurodegeneration: the role of the immune system in humans
+
+Lopez-Lee C, Kodama L, Gan L. Sex differences in neurodegeneration: the role
+of the immune system in humans. *Biological Psychiatry* 91(1), 72–80 (2022).
+
+- [doi:10.1016/j.biopsych.2021.01.002](https://doi.org/10.1016/j.biopsych.2021.01.002)
+- [Free full text on PubMed Central (PMC8263798)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8263798/)
+
+**Why read it.** It keeps to human studies and covers four diseases: multiple
+sclerosis, Alzheimer's disease, Parkinson's disease, and amyotrophic lateral
+sclerosis. For each one it gives the clinical sex differences first, then the
+genomic and transcriptomic evidence that the brain's innate immune system is
+involved.
+
+**Focus on.** Table 1, which summarises the known sex differences across the
+four diseases. In the Alzheimer's section, "Transcriptomic microglial
+sex-differences in brains from AD patients". "Conclusion and outlook" has the
+authors' recommendations for sex-based analyses.
+
+## Other neurodegenerative diseases
+
+### Vegeto et al. (2020): The role of sex and sex hormones in neurodegenerative diseases
+
+Vegeto E, Villa A, Della Torre S, Crippa V, Rusmini P, Cristofani R, Galbiati
+M, Maggi A, Poletti A. The role of sex and sex hormones in neurodegenerative
+diseases. *Endocrine Reviews* 41(2), 273–319 (2020).
+
+- [doi:10.1210/endrev/bnz005](https://doi.org/10.1210/endrev/bnz005)
+- [Free full text on PubMed Central (PMC7156855)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7156855/)
+
+**Why read it.** A long reference on sex steroids across Alzheimer's disease,
+Parkinson's disease, amyotrophic lateral sclerosis, and spinal and bulbar
+muscular atrophy. For each disease it covers pathogenesis, the non-neuronal
+cells involved, and the sex differences. It then explains how sex steroids
+work in the nervous system (receptors, neurosteroids, effects on neural
+cells) and what is known about their influence on each disease.
+
+**Focus on.** Don't read it end to end. Start with "Essential points" at the
+top, then the "Sex differences in" subsection for the disease you need. "Sex
+Steroids in the Mammalian Nervous System" is the primer to use when a paper
+assumes you know hormone receptors and neurosteroids.
+
+### Cerri et al. (2019): Parkinson's disease in women and men: what's the difference?
+
+Cerri S, Mus L, Blandini F. Parkinson's disease in women and men: what's the
+difference? *Journal of Parkinson's Disease* 9(3), 501–515 (2019).
+
+- [doi:10.3233/JPD-191683](https://doi.org/10.3233/JPD-191683)
+- [Free full text on PubMed Central (PMC6700650)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6700650/)
+
+**Why read it.** Parkinson's disease is the counterexample to Alzheimer's: the
+risk is twice as high in men, but women have higher mortality and faster
+progression. The review covers differences in motor and non-motor symptoms,
+risk factors, response to treatment, and pathophysiology.
+
+**Focus on.** "Impact of biological sex on PD pathophysiology"
+(dopaminergic neurodegeneration, neuroinflammation, oxidative stress) and
+Figure 2. If you work on the
+[environmental exposures line](../research/index.qmd#environmental-exposures),
+also read "Environmental risk factors".

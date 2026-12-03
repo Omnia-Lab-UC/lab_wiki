@@ -38,6 +38,32 @@ Rappoport & Shamir (2018) before you choose methods to compare against, Belkin &
 (2003) and Zelnik-Manor & Perona (2004) when you tune the clustering step or
 want to plot the fused network.
 
+## Sex differences
+
+If you're starting on the
+[sex differences line](../research/index.qmd#sex-differences-in-neurodegenerative-disease),
+read in this order:
+
+1. Dubal et al. (2025), on
+   [Sex Differences in Neurodegenerative Disease](sex-differences-neurodegeneration.qmd),
+   for why sex matters in brain aging. It's five pages.
+2. McCarthy et al. (2012), on
+   [Sex Differences: Concepts and Study Design](sex-differences.qmd), for the
+   types of sex differences and how their causes are worked out.
+3. Ferretti et al. (2018), for the clinical picture in Alzheimer's disease.
+4. Lopez-Lee et al. (2024), for the mechanisms.
+5. Guo et al. (2022), for what omics studies have found.
+
+Before you analyse data, read Rich-Edwards et al. (2018) and Garcia-Sifuentes
+& Maney (2021) on the concepts page. Both are about testing a sex difference
+as an interaction.
+
+Read the rest when your work needs them: Arnold (2017) and Khramtsova et al.
+(2019) for sex chromosomes and genetics, Klein & Flanagan (2016), Kodama & Gan
+(2019), and Lopez-Lee et al. (2022) for immunity and microglia, Riedel et al.
+(2016) for *APOE*, and Vegeto et al. (2020) and Cerri et al. (2019) for
+hormones and diseases other than Alzheimer's.
+
 ## Adding a paper
 
 - Add it to the topic page where it fits, or start a new topic page if none

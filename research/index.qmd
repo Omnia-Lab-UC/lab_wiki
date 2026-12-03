@@ -34,6 +34,10 @@ across molecular, clinical, and cognitive levels.
 - **Data:** [SEA-AD](../databases/sea-ad.qmd) (single-cell and spatial,
   open), [ROSMAP](../databases/rosmap.qmd) and [ADNI](../databases/adni.qmd)
   (controlled access; Tomás adds you).
+- **Reading:** the
+  [sex differences reading order](../papers/index.qmd#sex-differences) in
+  Papers. It starts with background on sex as a biological variable and goes
+  on to reviews on Alzheimer's and other neurodegenerative diseases.
 - **Getting started:** the
   [single-cell tutorials](https://omnia-lab-uc.github.io/single-cell_tutorials/)
   use SEA-AD and cover pseudoreplication (tutorial 03a) and pseudobulk testing
