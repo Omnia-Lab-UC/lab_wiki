@@ -1,5 +1,5 @@
 ---
-title: "Databases"
+title: "External Datasets"
 description: "External datasets the lab works with, and how to get access to each."
 listing:
   id: database-pages
