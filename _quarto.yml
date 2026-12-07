@@ -34,10 +34,11 @@ website:
         contents: computing/*.qmd
       - section: "Data"
         href: data/index.qmd
-        contents: data/*.qmd
-      - section: "Databases"
-        href: databases/index.qmd
-        contents: databases/*.qmd
+        contents:
+          - auto: "data/*.qmd"
+          - section: "External Datasets"
+            href: databases/index.qmd
+            contents: databases/*.qmd
       - section: "Projects"
         href: projects/index.qmd
         contents: projects/*.qmd

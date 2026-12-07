@@ -160,7 +160,7 @@ your need-support items there. For anything you'd rather not post, writing
 "let's talk in my 1:1" or sending Tomás a direct message is fine.
 
 Updates contain aggregates and figures only: no individual-level data and no
-credentials. See [Databases](../databases/index.qmd) for which datasets have
+credentials. See [External Datasets](../databases/index.qmd) for which datasets have
 sharing restrictions.
 
 Regular updates help maintain accountability, track progress, and ensure timely

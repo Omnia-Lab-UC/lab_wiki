@@ -48,4 +48,4 @@ in a folder named like the wiki page, and link to it from a Materials section.
 Ask the student before publishing a page with their name on it. Don't include
 their IPRE report form or anything else with personal identifiers, and don't
 include results from controlled-access data (see
-[Databases](../databases/index.qmd)).
+[External Datasets](../databases/index.qmd)).

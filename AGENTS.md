@@ -22,6 +22,8 @@ There are no tests; a clean `quarto render` is the acceptance check.
 - Content lives in one folder per section. Each has an `index.qmd` with a
   `listing` block that auto-lists the section's pages — don't hand-maintain
   page lists.
+- `databases/` is its own folder but is nested in the sidebar as
+  "External Datasets" under Data; it is not a top-level section.
 - Exception: `tutorials/` is a single sidebar link, not a glob, and its
   `index.qmd` is hand-written. A new page there won't show up in the sidebar
   or a listing; link it from `tutorials/index.qmd`.
