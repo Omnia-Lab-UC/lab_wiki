@@ -41,6 +41,18 @@ start of any project.
   principles for making data and code findable, accessible, interoperable, and
   reusable. A Library Carpentry lesson that is still in pre-alpha, so expect
   rough edges.
+- **[Claude Academy](https://academy.claude.com/)** — Anthropic's free courses
+  on working with Claude. Optional, for anyone using the lab's Claude
+  organization. Read [AI Tools and Lab Data](../data/ai-tools-and-lab-data.qmd)
+  first: the courses don't cover the lab's data rules.
+  - [AI Fluency: Framework and foundations](https://academy.claude.com/courses/ai-fluency-framework-foundations)
+    (about 4 hours) — a general framework for deciding what to delegate to an
+    AI, how to ask for it, and how to check what comes back. A good starting
+    point if you're new to AI tools.
+  - [AI capabilities and limitations](https://academy.claude.com/courses/ai-capabilities-and-limitations)
+    (about 3.5 hours) — what language models can and can't do, and why.
+  - [Claude Code](https://academy.claude.com/products/code) — material on the
+    coding agent. Worth a look before the spec-driven development track below.
 - **Spec-driven development with coding agents** — writing clear specs that
   give a coding agent the context it needs to build maintainable software. Take
   it after Git and Python: you need to be able to read and check the code an
