@@ -27,6 +27,11 @@ Institute.
 The first paper focused on the middle temporal gyrus; more brain regions have
 been added since. Check the data page for the current list.
 
+For a lab summary of the cohort, cell taxonomy (classes and non-neuronal
+subclasses), AnnData structure, donor metadata fields, and brain regions, see
+[SEA-AD data and cohort information (PDF)](files/sea-ad-data-and-cohort-information.pdf)
+(Paulina Masse, December 2026).
+
 ## Downloading
 
 Processed data are in public S3 buckets, and you don't need an AWS account to
