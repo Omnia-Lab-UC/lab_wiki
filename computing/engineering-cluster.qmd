@@ -160,6 +160,8 @@ DT's usage policy, in short:
 - Use the cluster for teaching and research.
 - Share fairly. There are few hard limits, but DT stops jobs that take over
   the cluster.
+- Request memory on every job with `--mem`. See
+  [Memory](cluster-jobs.qmd#memory).
 - Run only licensed software. Unlicensed software is prohibited.
 - You're responsible for making sure your data are legal to use there. DT
   names medical records, contact details, and personal ID numbers (RUT) as

@@ -13,6 +13,13 @@ resources are free. You can log out while it runs.
 To log in and set up SSH keys, see
 [Engineering School HPC Cluster](engineering-cluster.qmd#logging-in).
 
+::: {.callout-important}
+## Every job must request memory
+
+Since December 2026, every job has to say how much RAM it needs with
+`#SBATCH --mem`. See [Memory](#memory) for how to choose a value.
+:::
+
 ## A first job {#first-job}
 
 Save this as `submit.sh` in your home folder on the cluster:
@@ -24,6 +31,7 @@ Save this as `submit.sh` in your home folder on the cluster:
 #SBATCH --partition=full            # which partition to use
 #SBATCH --ntasks=1
 #SBATCH --cpus-per-task=1           # number of CPU cores
+#SBATCH --mem=4G                    # RAM for the job (required)
 #SBATCH --mail-type=END,FAIL        # email when the job ends or fails
 #SBATCH --mail-user=you@uc.cl
 
@@ -66,8 +74,34 @@ you asked for, so you can rerun it.
   n_cores = int(os.environ.get("SLURM_CPUS_PER_TASK", 1))
   ```
 
+- **Memory:** required on every job. See [Memory](#memory) below.
 - **Limits:** the DT page lists no time or resource limits, but DT stops jobs
   that take over the cluster.
+
+### Memory {#memory}
+
+Set the RAM your job needs with `--mem`, for example `#SBATCH --mem=16G`.
+The value is per node, and units are `M` or `G`. Those gigabytes are
+reserved for your job while it runs, whether you use them or not.
+
+- **Too little:** SLURM usually kills a job that goes over its request. The
+  job shows the state `OUT_OF_MEMORY`, and the output file mentions an
+  `oom-kill` event. Rerun it with more memory.
+- **Too much:** your job waits until a node has that much free, and the
+  memory you don't use is unavailable to everyone else. A request larger
+  than any node in the partition can never run. See
+  [What's available](engineering-cluster.qmd#partitions) for the RAM per
+  node.
+
+To find a good value, run your job once on a realistic input with a
+generous request, then check how much it actually used:
+
+```bash
+sacct -j <jobid> --format=JobID,JobName,ReqMem,MaxRSS,State
+```
+
+`MaxRSS` is the peak memory used. Request that plus some headroom (about
+20–30%) for the next runs.
 
 ### Priority
 
@@ -88,7 +122,7 @@ Install packages, build conda environments, compile code, and test scripts
 in an interactive session on a compute node, not on the login node:
 
 ```bash
-srun --partition=full --ntasks=1 --cpus-per-task=2 --pty bash
+srun --partition=full --ntasks=1 --cpus-per-task=2 --mem=8G --pty bash
 ```
 
 Your prompt now runs on a compute node. Type `exit` when you're done to
@@ -126,6 +160,7 @@ Batch jobs don't load your `~/.bashrc` on their own, so add
 #SBATCH --partition=512x1024
 #SBATCH --ntasks=1
 #SBATCH --cpus-per-task=1
+#SBATCH --mem=16G
 #SBATCH --mail-type=END,FAIL
 #SBATCH --mail-user=you@uc.cl
 
@@ -145,6 +180,7 @@ Use the `gpus` partition and request GPUs with `--gres`:
 #SBATCH --output=gpu-job-%j.out
 #SBATCH --partition=gpus
 #SBATCH --gres=gpu:1                # number of GPUs
+#SBATCH --mem=32G                   # system RAM, separate from GPU memory
 #SBATCH --mail-type=END,FAIL
 #SBATCH --mail-user=you@uc.cl
 
@@ -166,6 +202,7 @@ use.
 | `squeue` | Every job on the cluster |
 | `sinfo` | Partitions and the state of their nodes |
 | `scancel <jobid>` | Cancel one of your jobs |
+| `sacct -j <jobid> --format=JobID,ReqMem,MaxRSS,Elapsed,State` | Memory and time a finished job used |
 
 The DT page also suggests these more detailed views:
 
