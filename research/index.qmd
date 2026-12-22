@@ -35,7 +35,7 @@ across molecular, clinical, and cognitive levels.
   open), [ROSMAP](../databases/rosmap.qmd) and [ADNI](../databases/adni.qmd)
   (controlled access; Tomás adds you).
 - **Reading:** the
-  [sex differences reading order](../papers/index.qmd#sex-differences) in
+  [sex differences reading order](../papers/sex-differences-neurodegeneration.qmd#reading-order) in
   Papers. It starts with background on sex as a biological variable and goes
   on to reviews on Alzheimer's and other neurodegenerative diseases.
 - **Getting started:** the
@@ -63,8 +63,8 @@ In this line the groups are the sexes and the stages are disease stages, but
 the method isn't specific to sex: it compares any groups along any ordered
 stages.
 
-- **Background reading:** the
-  [patient similarity networks reading order](../papers/index.qmd#patient-similarity-networks)
+- **Background reading:**
+  [Patient Similarity Networks and Multi-Omics Integration](../papers/patient-similarity-networks.qmd)
   in Papers covers similarity network fusion and spectral embedding.
 - **Applications:**
   [`sead_sexdiff`](https://github.com/Omnia-Lab-UC/sead_sexdiff) (SEA-AD
@@ -113,8 +113,8 @@ aware of its context.
 
 - **Multi-omics integration.** Both biological lines combine several types
   of data measured on the same people. The
-  [Multi-Omics Integration](../papers/multi-omics-integration.qmd) reading
-  list covers the main strategies.
+  [multi-omics integration](../papers/patient-similarity-networks.qmd#multi-omics-integration)
+  papers cover the main strategies.
 - **ROSMAP and ADNI** are Alzheimer's cohorts, but each collects much more
   than diagnosis: omics, cognition, clinical data, and in ADNI, imaging.
   Consider them for questions in other lines too.

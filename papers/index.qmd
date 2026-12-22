@@ -11,63 +11,21 @@ listing:
   sort-ui: false
 ---
 
-Reading lists for the methods we use in the lab, one page per topic. Each entry
-says why the paper matters for our work and which parts to read closely.
+Reading lists for the methods we use in the lab, one page per broad topic,
+split into sections by subtopic. Each entry says why the paper matters for our
+work and which parts to read closely.
 
 ## Topics
 
 ::: {#paper-topics}
 :::
 
-## Patient similarity networks
-
-If you're starting on patient similarity networks (PSN), read in this order:
-
-1. [Patient Similarity Networks](patient-similarity-networks.qmd): Pai & Bader
-   (2018), for what PSNs are and why we use them.
-2. [Multi-Omics Integration](multi-omics-integration.qmd): Ritchie et al.
-   (2015), for the main integration strategies and where SNF fits among them.
-3. [Similarity Network Fusion](similarity-network-fusion.qmd): Wang et al.
-   (2014), the method itself.
-4. [Spectral Clustering and Embedding](spectral-clustering.qmd): von Luxburg
-   (2007), for the clustering step that runs on the fused network.
-
-Read the other papers on those pages when your work needs them: Gliozzo et
-al. (2022) when you choose similarity measures or look at alternatives to SNF,
-Rappoport & Shamir (2018) before you choose methods to compare against, Belkin & Niyogi
-(2003) and Zelnik-Manor & Perona (2004) when you tune the clustering step or
-want to plot the fused network.
-
-## Sex differences
-
-If you're starting on the
-[sex differences line](../research/index.qmd#sex-differences-in-neurodegenerative-disease),
-read in this order:
-
-1. Dubal et al. (2025), on
-   [Sex Differences in Neurodegenerative Disease](sex-differences-neurodegeneration.qmd),
-   for why sex matters in brain aging. It's five pages.
-2. McCarthy et al. (2012), on
-   [Sex Differences: Concepts and Study Design](sex-differences.qmd), for the
-   types of sex differences and how their causes are worked out.
-3. Ferretti et al. (2018), for the clinical picture in Alzheimer's disease.
-4. Lopez-Lee et al. (2024), for the mechanisms.
-5. Guo et al. (2022), for what omics studies have found.
-
-Before you analyse data, read Rich-Edwards et al. (2018) and Garcia-Sifuentes
-& Maney (2021) on the concepts page. Both are about testing a sex difference
-as an interaction.
-
-Read the rest when your work needs them: Arnold (2017) and Khramtsova et al.
-(2019) for sex chromosomes and genetics, Klein & Flanagan (2016), Kodama & Gan
-(2019), and Lopez-Lee et al. (2022) for immunity and microglia, Riedel et al.
-(2016) for *APOE*, and Vegeto et al. (2020) and Cerri et al. (2019) for
-hormones and diseases other than Alzheimer's.
-
 ## Adding a paper
 
-- Add it to the topic page where it fits, or start a new topic page if none
-  does.
+- Add it to the section of the topic page where it fits. If no section fits,
+  add one to the closest page. Start a new topic page only for a topic that
+  none of the existing pages covers, so the section doesn't fill up with
+  pages of one or two papers.
 - Give the full citation, a DOI link, and a link to a free full text (PubMed
   Central, arXiv, or an author copy) when there is one. Then add a few lines on
   why to read it and what to focus on.
