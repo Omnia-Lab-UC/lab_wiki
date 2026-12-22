@@ -6,6 +6,9 @@ description: "Where sex differences come from, how they show up in genomics and 
 Background reading on sex as a biological variable, not tied to one disease.
 Most entries are reviews. For the disease side, see
 [Sex Differences in Neurodegenerative Disease](sex-differences-neurodegeneration.qmd).
+If you're starting on the sex differences line, follow the
+[reading order](sex-differences-neurodegeneration.qmd#reading-order) there; it
+covers both pages.
 
 ## Concepts
 

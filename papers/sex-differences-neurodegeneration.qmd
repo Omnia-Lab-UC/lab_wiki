@@ -9,6 +9,36 @@ Most are about Alzheimer's disease. For the concepts and the statistics behind
 them, see
 [Sex Differences: Concepts and Study Design](sex-differences.qmd).
 
+## Reading order
+
+This order covers both sex differences pages. If you're starting on the line,
+read:
+
+1. [Dubal et al. (2025)](#dubal-et-al.-2025-biological-sex-matters-in-brain-aging),
+   for why sex matters in brain aging. It's five pages.
+2. [McCarthy et al. (2012)](sex-differences.qmd#mccarthy-et-al.-2012-sex-differences-in-the-brain-the-not-so-inconvenient-truth),
+   on the concepts page, for the types of sex differences and how their
+   causes are worked out.
+3. [Ferretti et al. (2018)](#ferretti-et-al.-2018-sex-differences-in-alzheimer-disease-the-gateway-to-precision-medicine),
+   for the clinical picture in Alzheimer's disease.
+4. [Lopez-Lee et al. (2024)](#lopez-lee-et-al.-2024-mechanisms-of-sex-differences-in-alzheimers-disease),
+   for the mechanisms.
+5. [Guo et al. (2022)](#guo-et-al.-2022-sex-differences-in-alzheimers-disease-insights-from-the-multiomics-landscape),
+   for what omics studies have found.
+
+Before you analyse data, read
+[Rich-Edwards et al. (2018)](sex-differences.qmd#rich-edwards-et-al.-2018-sex-and-gender-differences-research-design-for-basic-clinical-and-population-studies)
+and
+[Garcia-Sifuentes & Maney (2021)](sex-differences.qmd#garcia-sifuentes-maney-2021-reporting-and-misreporting-of-sex-differences-in-the-biological-sciences)
+on the concepts page. Both are about testing a sex difference as an
+interaction.
+
+Read the rest when your work needs them: Arnold (2017) and Khramtsova et al.
+(2019) for sex chromosomes and genetics, Klein & Flanagan (2016), Kodama & Gan
+(2019), and Lopez-Lee et al. (2022) for immunity and microglia, Riedel et al.
+(2016) for *APOE*, and Vegeto et al. (2020) and Cerri et al. (2019) for
+hormones and diseases other than Alzheimer's.
+
 ## Brain aging
 
 ### Dubal et al. (2025): Biological sex matters in brain aging
