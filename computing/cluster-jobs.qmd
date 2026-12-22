@@ -14,10 +14,12 @@ To log in and set up SSH keys, see
 [Engineering School HPC Cluster](engineering-cluster.qmd#logging-in).
 
 ::: {.callout-important}
-## Every job must request memory
+## Request memory on every job
 
-Since December 2026, every job has to say how much RAM it needs with
-`#SBATCH --mem`. See [Memory](#memory) for how to choose a value.
+Since the December 2026 maintenance, SLURM reserves RAM per job, the same
+way it reserves cores. Say how much your job needs with `#SBATCH --mem`. A
+job without it gets a default that probably isn't enough for a large job.
+See [Memory](#memory) for how to choose a value.
 :::
 
 ## A first job {#first-job}
@@ -31,7 +33,7 @@ Save this as `submit.sh` in your home folder on the cluster:
 #SBATCH --partition=full            # which partition to use
 #SBATCH --ntasks=1
 #SBATCH --cpus-per-task=1           # number of CPU cores
-#SBATCH --mem=4G                    # RAM for the job (required)
+#SBATCH --mem=4G                    # RAM for the job
 #SBATCH --mail-type=END,FAIL        # email when the job ends or fails
 #SBATCH --mail-user=you@uc.cl
 
@@ -74,24 +76,35 @@ you asked for, so you can rerun it.
   n_cores = int(os.environ.get("SLURM_CPUS_PER_TASK", 1))
   ```
 
-- **Memory:** required on every job. See [Memory](#memory) below.
+- **Memory:** set it on every job. See [Memory](#memory) below.
 - **Limits:** the DT page lists no time or resource limits, but DT stops jobs
   that take over the cluster.
 
 ### Memory {#memory}
 
 Set the RAM your job needs with `--mem`, for example `#SBATCH --mem=16G`.
-The value is per node, and units are `M` or `G`. Those gigabytes are
-reserved for your job while it runs, whether you use them or not.
+The value is the total per node, and units are `M` or `G`. A number with no
+unit means megabytes. Those gigabytes are reserved for your job while it
+runs, whether you use them or not.
 
-- **Too little:** SLURM usually kills a job that goes over its request. The
+A job without `--mem` still runs, but with a default set by the cluster
+administrators, which probably isn't enough for a large job. Set it on
+every job, and add the line to scripts written before December 2026.
+
+To set memory per core instead, use `--mem-per-cpu`. For example,
+`--cpus-per-task=8` with `--mem-per-cpu=4G` reserves 32 GB. This helps when
+the number of cores changes between runs. Use `--mem` or `--mem-per-cpu`,
+not both.
+
+- **Too little:** SLURM stops a job that goes over its request. The
   job shows the state `OUT_OF_MEMORY`, and the output file mentions an
   `oom-kill` event. Rerun it with more memory.
 - **Too much:** your job waits until a node has that much free, and the
   memory you don't use is unavailable to everyone else. A request larger
   than any node in the partition can never run. See
   [What's available](engineering-cluster.qmd#partitions) for the RAM per
-  node.
+  node. If you need more than one node has, ask the
+  [help desk](engineering-cluster.qmd#help) about alternatives.
 
 To find a good value, run your job once on a realistic input with a
 generous request, then check how much it actually used:
@@ -100,8 +113,12 @@ generous request, then check how much it actually used:
 sacct -j <jobid> --format=JobID,JobName,ReqMem,MaxRSS,State
 ```
 
-`MaxRSS` is the peak memory used. Request that plus some headroom (about
-20–30%) for the next runs.
+`MaxRSS` is the peak memory used. Request that plus 10–20% headroom for the
+next runs. If `seff` is installed on the cluster, `seff <jobid>` prints a
+similar summary.
+
+To reserve a whole node, use `--exclusive` with `--mem=0`. That blocks the
+node for everyone else, so only do it when the job really needs it.
 
 ### Priority
 
@@ -129,8 +146,8 @@ Your prompt now runs on a compute node. Type `exit` when you're done to
 release the resources.
 
 The DT page tells you to use an interactive session for setup but doesn't
-give the command. The one above is standard SLURM. If it doesn't work on the
-cluster, ask the help desk and fix this page.
+give the command. The one above follows the example in the cluster
+administrators' December 2026 memory guide.
 
 ## Python or R with conda {#conda}
 
